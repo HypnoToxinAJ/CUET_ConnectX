@@ -65,7 +65,7 @@ Prerequisites:
 Backend (API):
 
 ```bash
-cd cuet-connectx-backend
+cd CUET-ConnectX\cuet-connectx-backend
 npm install
 # create .env from .env.example or set env vars
 npm run dev   # runs nodemon server.js for development
@@ -74,7 +74,7 @@ npm run dev   # runs nodemon server.js for development
 Frontend (web app):
 
 ```bash
-cd cuet-connectx-frontend
+cd CUET-ConnectX\cuet-connectx-frontend
 npm install
 npm run dev   # start Vite dev server
 ```

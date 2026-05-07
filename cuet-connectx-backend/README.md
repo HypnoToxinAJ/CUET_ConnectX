@@ -73,8 +73,8 @@ Frontend (Vercel)  →  Backend API (Render)  →  MongoDB Atlas
 ### Installation
 
 ```bash
-git clone https://github.com/sayed-115/cuet-connectx-backend.git
-cd cuet-connectx-backend
+git clone https://github.com/HypnoToxinAJ/CUET_ConnectX.git
+cd CUET-ConnectX\cuet-connectx-backend
 npm install
 ```
 
@@ -119,7 +119,7 @@ CORS_ORIGIN=http://localhost:5173
 node server.js
 ```
 
-Server starts at `http://localhost:5000`.
+The server usually starts on `http://localhost:5000`.
 
 ### Seed data
 

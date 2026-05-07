@@ -39,14 +39,14 @@ CUET ConnectX is a modern web platform designed to connect students and alumni o
 
 - [Node.js](https://nodejs.org/) (v18 or higher)
 - npm or yarn package manager
-- Backend server running (see [cuet-connectx-backend](https://github.com/sayed-115/cuet-connectx-backend))
+- Backend server running
 
 ### Installation
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/sayed-115/cuet-connectx-frontend.git
-   cd cuet-connectx-frontend
+   git clone https://github.com/HypnoToxinAJ/CUET_ConnectX.git
+   cd CUET-ConnectX\cuet-connectx-frontend
    ```
 
 2. **Install dependencies**
